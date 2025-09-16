@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QuantumChain AI — Quantum × AI</title>
+  <meta name="description" content="QuantumChain AI — where Quantum Computing meets Artificial Intelligence. Alien Neural Networks, quantum-powered models, and HUMAN+ vision." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small utility styles for better canvas handling */
+    .hero-canvas { width: 100%; height: 520px; display: block; }
+    @media (min-width: 1024px) { .hero-canvas { height: 640px; } }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased leading-relaxed">
+  <!-- NAV -->
+  <header class="bg-white shadow sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-indigo-600 to-purple-500 flex items-center justify-center text-white font-bold">Q</div>
+        <div>
+          <h1 class="text-lg font-semibold">QuantumChain AI, Inc.</h1>
+          <p class="text-xs text-gray-500">Quantum × AI · Alien Neural Networks · HUMAN+</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-4 text-sm">
+        <a href="#home" class="hover:underline">Home</a>
+        <a href="#research" class="hover:underline">Research</a>
+        <a href="#products" class="hover:underline">Products</a>
+        <a href="#team" class="hover:underline">Team</a>
+        <a href="#careers" class="hover:underline">Careers</a>
+        <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-md hover:opacity-95">Contact</a>
+      </nav>
+      <div class="md:hidden">
+        <button id="menu-btn" aria-label="Toggle menu" class="p-2 rounded-md border">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home" class="relative">
+    <!-- HERO with fullscreen 3D and CTA -->
+    <section class="relative">
+      <div class="absolute inset-0">
+        <canvas id="hero-canvas" class="hero-canvas" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-6 py-28 lg:py-40">
+        <div class="grid lg:grid-cols-2 gap-8 items-center">
+          <div class="z-10">
+            <h2 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight drop-shadow-lg">Quantum-powered <span class="text-indigo-300">AI</span> for a <span class="text-purple-300">brighter</span> future</h2>
+            <p class="mt-4 text-indigo-100 max-w-xl">We build Alien Neural Networks (ANNs) and hybrid quantum-classical solutions to tackle challenges in healthcare, climate, finance, defense, and space. Scalable, ethical, and production-ready.</p>
+
+            <div class="mt-6 flex gap-3">
+              <a href="#contact" class="inline-flex items-center gap-2 bg-white text-indigo-700 px-4 py-2 rounded-md shadow">Get in touch</a>
+              <a href="#research" class="inline-flex items-center gap-2 border border-white/30 text-white px-4 py-2 rounded-md">Explore research</a>
+            </div>
+
+            <div class="mt-8 grid grid-cols-2 gap-4 text-sm">
+              <div class="bg-white/10 p-4 rounded-lg">
+                <strong class="text-white">Founded</strong>
+                <p class="text-indigo-100 text-xs mt-1">QuantumChain AI, Inc.</p>
+              </div>
+              <div class="bg-white/10 p-4 rounded-lg">
+                <strong class="text-white">Primary Focus</strong>
+                <p class="text-indigo-100 text-xs mt-1">Quantum AI Research & Applications</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="z-10">
+            <div class="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-6 shadow-2xl">
+              <h3 class="text-lg text-white font-semibold">Live demo</h3>
+              <p class="text-sm text-indigo-100 mt-2">Interactive visualization — rotate, zoom, and explore a procedural quantum lattice. Works on desktop & mobile.</p>
+              <div class="mt-4">
+                <button id="demo-toggle" class="bg-indigo-600 text-white px-4 py-2 rounded">Toggle Animation</button>
+                <a href="#products" class="ml-3 text-sm text-indigo-100 underline">See Products</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section id="research" class="max-w-6xl mx-auto px-6 py-16">
+      <h3 class="text-3xl font-semibold">Research & Publications</h3>
+      <p class="mt-3 text-gray-600 max-w-2xl">At the core of QuantumChain AI is rigorous research — from Alien Neural Network architectures to quantum-enhanced optimization and post-quantum cryptography. We publish, open-source, and collaborate with academic and industry partners.</p>
+
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <article class="bg-white p-6 rounded-lg shadow-sm">
+          <h4 class="font-semibold">Alien Neural Networks (ANNs)</h4>
+          <p class="text-sm mt-2 text-gray-600">A new class of neural architectures designed for hybrid quantum-classical execution with improved generalization and efficiency.</p>
+          <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Read paper →</a>
+        </article>
+        <article class="bg-white p-6 rounded-lg shadow-sm">
+          <h4 class="font-semibold">Quantum-Accelerated Optimization</h4>
+          <p class="text-sm mt-2 text-gray-600">Using quantum algorithms for combinatorial optimization and model training speedups in real-world workflows.</p>
+          <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Read paper →</a>
+        </article>
+        <article class="bg-white p-6 rounded-lg shadow-sm">
+          <h4 class="font-semibold">Ethics & Safety</h4>
+          <p class="text-sm mt-2 text-gray-600">Safety-first model design, data governance, and transparency practices to ensure responsible deployment.</p>
+          <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Read guidelines →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="bg-gradient-to-r from-white to-indigo-50 py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h3 class="text-3xl font-semibold">Products & Services</h3>
+        <p class="mt-3 text-gray-600 max-w-2xl">Commercial and research offerings built from our core IP — designed for enterprises and research teams.</p>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h4 class="font-semibold">InspiraAI</h4>
+            <p class="text-sm mt-2 text-gray-600">Our image generation model for high-fidelity, controllable synthesis — optimized with quantum-inspired algorithms.</p>
+            <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Docs →</a>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h4 class="font-semibold">Qveo AI</h4>
+            <p class="text-sm mt-2 text-gray-600">Video generation & simulation pipelines for cinematic and research-grade outputs.</p>
+            <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Docs →</a>
+          </div>
+
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h4 class="font-semibold">Quantum Compute Hub</h4>
+            <p class="text-sm mt-2 text-gray-600">A hybrid runtime environment to run workloads across classical GPUs and quantum accelerators (simulated & hardware-backed).</p>
+            <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Get started →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="max-w-6xl mx-auto px-6 py-16">
+      <h3 class="text-3xl font-semibold">Team & Advisors</h3>
+      <p class="mt-3 text-gray-600 max-w-2xl">A multidisciplinary team of researchers, engineers, and domain experts — united to push the boundary of computation and human wellbeing.</p>
+
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-lg text-center shadow-sm">
+          <div class="w-20 h-20 mx-auto rounded-full bg-indigo-100 flex items-center justify-center font-semibold text-indigo-700">S</div>
+          <h5 class="mt-3 font-semibold">Santhosh</h5>
+          <p class="text-sm text-gray-600">Founder & CEO</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg text-center shadow-sm">
+          <div class="w-20 h-20 mx-auto rounded-full bg-indigo-100 flex items-center justify-center font-semibold text-indigo-700">A</div>
+          <h5 class="mt-3 font-semibold">Aisha</h5>
+          <p class="text-sm text-gray-600">Head of Research</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg text-center shadow-sm">
+          <div class="w-20 h-20 mx-auto rounded-full bg-indigo-100 flex items-center justify-center font-semibold text-indigo-700">R</div>
+          <h5 class="mt-3 font-semibold">Ravi</h5>
+          <p class="text-sm text-gray-600">Engineering Lead</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg text-center shadow-sm">
+          <div class="w-20 h-20 mx-auto rounded-full bg-indigo-100 flex items-center justify-center font-semibold text-indigo-700">M</div>
+          <h5 class="mt-3 font-semibold">Maya</h5>
+          <p class="text-sm text-gray-600">Product & Partnerships</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Careers -->
+    <section id="careers" class="bg-white py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <h3 class="text-2xl font-semibold">Careers</h3>
+        <p class="mt-2 text-gray-600">We’re hiring engineers, researchers, and product folks. If you’re passionate about quantum and AI, reach out.</p>
+        <div class="mt-6 grid md:grid-cols-3 gap-4">
+          <div class="p-4 border rounded-lg">
+            <strong>Research Engineer</strong>
+            <p class="text-sm text-gray-600 mt-2">Work on ANNs and hybrid training pipelines.</p>
+            <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Apply →</a>
+          </div>
+          <div class="p-4 border rounded-lg">
+            <strong>Full-stack Engineer</strong>
+            <p class="text-sm text-gray-600 mt-2">Build production tooling and web infra.</p>
+            <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Apply →</a>
+          </div>
+          <div class="p-4 border rounded-lg">
+            <strong>Quantum Research Intern</strong>
+            <p class="text-sm text-gray-600 mt-2">6-month internship for students and early career researchers.</p>
+            <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Apply →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog / Updates -->
+    <section id="blog" class="max-w-6xl mx-auto px-6 py-16">
+      <h3 class="text-2xl font-semibold">News & Updates</h3>
+      <p class="mt-2 text-gray-600">Latest research, product launches, and events.</p>
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <article class="bg-white p-6 rounded-lg shadow-sm">
+          <h4 class="font-semibold">Launch of InspiraAI</h4>
+          <p class="text-sm text-gray-600 mt-2">We released a developer preview of our image model.</p>
+          <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Read →</a>
+        </article>
+        <article class="bg-white p-6 rounded-lg shadow-sm">
+          <h4 class="font-semibold">ANNs: Technical Report</h4>
+          <p class="text-sm text-gray-600 mt-2">Technical deep-dive into our Alien Neural Networks architecture.</p>
+          <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Read →</a>
+        </article>
+        <article class="bg-white p-6 rounded-lg shadow-sm">
+          <h4 class="font-semibold">Partnering with Labs</h4>
+          <p class="text-sm text-gray-600 mt-2">Collaboration announcement with academic labs on quantum simulation.</p>
+          <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Read →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-gradient-to-r from-white to-indigo-50 py-16">
+      <div class="max-w-3xl mx-auto px-6">
+        <h3 class="text-2xl font-semibold">Get in touch</h3>
+        <p class="text-gray-600 mt-2">Interested in collaborating, investing, or joining the team? Send us a note.</p>
+        <form class="mt-6 grid sm:grid-cols-2 gap-4" onsubmit="submitForm(event)">
+          <input required name="name" placeholder="Your name" class="p-3 rounded border" />
+          <input required name="email" type="email" placeholder="Email" class="p-3 rounded border" />
+          <input name="company" placeholder="Company (optional)" class="p-3 rounded border" />
+          <textarea required name="message" placeholder="How can we help?" class="p-3 rounded border h-32 sm:col-span-2"></textarea>
+          <button type="submit" class="sm:col-span-2 bg-indigo-600 text-white px-4 py-2 rounded">Send message</button>
+        </form>
+        <p id="form-status" class="text-sm text-green-600 mt-2 hidden">Thanks — message sent (demo).</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t bg-white">
+    <div class="max-w-7xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-6">
+      <div>
+        <h4 class="font-semibold">QuantumChain AI, Inc.</h4>
+        <p class="text-sm text-gray-600 mt-2">Pioneering the intersection of quantum computing and artificial intelligence. HUMAN+ vision.</p>
+      </div>
+      <div>
+        <h5 class="font-semibold">Product</h5>
+        <ul class="text-sm text-gray-600 mt-2 space-y-2">
+          <li><a href="#">InspiraAI</a></li>
+          <li><a href="#">Qveo AI</a></li>
+          <li><a href="#">Quantum Compute Hub</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-semibold">Legal & Contact</h5>
+        <ul class="text-sm text-gray-600 mt-2 space-y-2">
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="mailto:contact@quantumcha.in">contact@quantumcha.in</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t py-6 text-center text-sm text-gray-500">© QuantumChain AI, Inc. — HUMAN+ Vision</div>
+  </footer>
+
+  <script>
+    // Demo form handler
+    function submitForm(e) {
+      e.preventDefault();
+      const status = document.getElementById('form-status');
+      status.classList.remove('hidden');
+      setTimeout(()=> status.classList.add('hidden'), 4000);
+      e.target.reset();
+    }
+
+    // Mobile menu (simple toggle) - guard in case button is missing
+    const menuBtn = document.getElementById('menu-btn');
+    if (menuBtn) {
+      menuBtn.addEventListener('click', ()=>{
+        alert('Mobile menu: please use the canvas or provide menu items to implement.');
+      });
+    }
+  </script>
+
+  <!-- Three.js scene as an ES module: proper OrbitControls import -->
+  <script type="module">
+    import * as THREE from 'https://unpkg.com/three@0.158.0/build/three.module.js';
+    import { OrbitControls } from 'https://unpkg.com/three@0.158.0/examples/jsm/controls/OrbitControls.js';
+
+    const canvas = document.getElementById('hero-canvas');
+    // create renderer using the canvas element
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+    renderer.setPixelRatio(window.devicePixelRatio || 1);
+
+    const scene = new THREE.Scene();
+    scene.fog = new THREE.FogExp2(0x0b1020, 0.06);
+
+    const camera = new THREE.PerspectiveCamera(45, 2, 0.1, 1000); // aspect will be set on resize
+    camera.position.set(0, 0, 8);
+
+    const hemi = new THREE.HemisphereLight(0xffffff, 0x080820, 0.9);
+    scene.add(hemi);
+    const dir = new THREE.DirectionalLight(0xffffff, 0.6);
+    dir.position.set(5,10,7);
+    scene.add(dir);
+
+    // procedural lattice (instanced spheres connected with lines)
+    const nodes = new THREE.Group();
+    const nodeGeom = new THREE.SphereGeometry(0.06, 12, 12);
+    const nodeMat = new THREE.MeshStandardMaterial({ metalness: 0.6, roughness: 0.2 });
+
+    const positions = [];
+    const grid = 5;
+    for (let x=-grid; x<=grid; x+=2){
+      for (let y=-grid; y<=grid; y+=2){
+        for (let z=-grid; z<=grid; z+=2){
+          const nx = x*0.4 + (Math.random()-0.5)*0.15;
+          const ny = y*0.4 + (Math.random()-0.5)*0.15;
+          const nz = z*0.4 + (Math.random()-0.5)*0.15;
+          const node = new THREE.Mesh(nodeGeom, nodeMat);
+          node.position.set(nx, ny, nz);
+          nodes.add(node);
+          positions.push(node.position);
+        }
+      }
+    }
+    scene.add(nodes);
+
+    // lines between some nodes
+    const lineMat = new THREE.LineBasicMaterial({ transparent: true, opacity: 0.6 });
+    const lineGeom = new THREE.BufferGeometry();
+    const linePositions = [];
+    for (let i=0; i<positions.length; i++){
+      for (let j=i+1; j<positions.length; j++){
+        const d = positions[i].distanceTo(positions[j]);
+        if (d < 0.9 && Math.random() < 0.07){
+          linePositions.push(positions[i].x, positions[i].y, positions[i].z);
+          linePositions.push(positions[j].x, positions[j].y, positions[j].z);
+        }
+      }
+    }
+    lineGeom.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3));
+    const lines = new THREE.LineSegments(lineGeom, lineMat);
+    scene.add(lines);
+
+    // particle halo
+    const particleCount = 600;
+    const ppos = new Float32Array(particleCount*3);
+    for (let i=0; i<particleCount; i++){
+      const r = 3 + Math.random()*3;
+      const theta = Math.random()*Math.PI*2;
+      const phi = Math.acos((Math.random()*2)-1);
+      ppos[i*3] = r * Math.sin(phi) * Math.cos(theta);
+      ppos[i*3+1] = r * Math.sin(phi) * Math.sin(theta);
+      ppos[i*3+2] = r * Math.cos(phi);
+    }
+    const pgeo = new THREE.BufferGeometry();
+    pgeo.setAttribute('position', new THREE.BufferAttribute(ppos, 3));
+    const pmat = new THREE.PointsMaterial({ size: 0.03 });
+    const points = new THREE.Points(pgeo, pmat);
+    scene.add(points);
+
+    // OrbitControls (correct constructor from module import)
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.autoRotate = true;
+    controls.autoRotateSpeed = 0.2;
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.minDistance = 3;
+    controls.maxDistance = 20;
+
+    // resize handling - uses canvas size (css defined)
+    function onWindowResize(){
+      const width = Math.max(300, canvas.clientWidth || window.innerWidth);
+      const height = Math.max(240, canvas.clientHeight || Math.max(420, window.innerHeight*0.45));
+      renderer.setSize(width, height, false);
+      camera.aspect = width / height;
+      camera.updateProjectionMatrix();
+    }
+    window.addEventListener('resize', onWindowResize);
+    onWindowResize();
+
+    // demo controls
+    let running = true;
+    const demoToggle = document.getElementById('demo-toggle');
+    if (demoToggle) demoToggle.addEventListener('click', ()=>{ running = !running; });
+
+    // animation
+    let t = 0;
+    function animate(){
+      if (running) t += 0.005;
+      nodes.rotation.y = t*0.6;
+      points.rotation.y = t*0.2;
+      lines.rotation.y = t*0.4;
+      controls.update();
+      renderer.render(scene, camera);
+      requestAnimationFrame(animate);
+    }
+    animate();
+
+    // small accessibility: default cursor
+    canvas.style.cursor = 'grab';
+    canvas.addEventListener('pointerdown', ()=> canvas.style.cursor = 'grabbing');
+    canvas.addEventListener('pointerup', ()=> canvas.style.cursor = 'grab');
+
+  </script>
+
+  <noscript>
+    <div class="max-w-6xl mx-auto px-6 py-8 text-center text-sm text-gray-600">Your browser does not support JavaScript modules. For the full interactive experience please use a modern browser (Chrome, Firefox, Safari, Edge).</div>
+  </noscript>
+
+</body>
+</html>
